@@ -1,4 +1,4 @@
-# Brawlhalla ModLoader ![Python 3.6](https://img.shields.io/badge/python-3.8-blue.svg)
+# Brawlhalla ModLoadera ![Python 3.6](https://img.shields.io/badge/python-3.8-blue.svg)
 
 **ModLoader** - tool for installing mods in Brawlhalla  
 **[ModCreator](https://github.com/LordShadow505/BrawlhallaModCreator)** - tool for creating mods for Brawlhalla
